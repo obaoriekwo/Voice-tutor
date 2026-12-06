@@ -1,0 +1,7 @@
+openai>=1.40
+edge-tts>=7.0
+sounddevice>=0.5
+miniaudio>=1.60
+numpy>=1.26
+# optional, for offline speech recognition (--stt whisper):
+# faster-whisper>=1.1
